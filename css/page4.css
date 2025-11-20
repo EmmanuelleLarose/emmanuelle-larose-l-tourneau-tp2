@@ -1,0 +1,99 @@
+.container {
+  background-color: white;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+
+  max-width: 1200px;
+  width: 100%;
+}
+
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1.2;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1.2;
+}
+
+
+.box {
+  min-height: 100px;
+  border-radius: 20px;
+  flex: 1;
+}
+
+.green  { background-color:green; }
+.blue   { background-color:white; }
+.red    { background-color:white; }
+.orange { background-color:darkred; }
+.yellow {
+  background-color: rgb(235, 76, 17);
+  min-height: 420px;
+}
+
+
+@media (max-width:900px) { /* avec 500 ca marche pas ? */
+  .container {
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .left,
+  .center,
+  .right {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .box {
+    width: 90%;
+    height: 120px;
+    min-height: unset;
+  }
+
+  .yellow {
+    width: 90%;
+    height: 200px;
+    min-height: unset;
+    
+  }
+}
+.drone1
+{
+   width: 300;
+    height: 200px;
+    min-height: unset;
+    border-radius: 30px;
+}
+.drone2
+{
+   width: 300;
+    height: 200px;
+    min-height: unset;
+    border-radius: 30px;
+}
+.fondA
+{
+  background-color: darkolivegreen;
+}
